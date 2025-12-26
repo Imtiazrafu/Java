@@ -1,0 +1,127 @@
+import java.util.*;
+
+class Box{
+
+private double width;
+private double height;
+private double depth;
+void print(){
+System.out.println("Width is="+width+"\nHeight is="+height+"\nDepth="+depth);
+
+}
+double w(){
+	return width;
+}
+	double h(){
+		return height;
+}
+double dd(){
+	return depth;
+}
+Box(Box ob){
+width=ob.width;
+height=ob.height;
+depth=ob.depth;
+
+}
+Box(double a,double b,double c){
+width=a;
+height=b;
+depth=c;
+
+}
+
+}
+
+
+class Boxweight extends Box{
+double weight;
+
+Boxweight(Boxweight ob){
+super(ob);
+weight=ob.weight;
+}
+
+Boxweight(double a,double b,double c,double d){
+super(a,b,c);
+weight=d;
+}
+
+void print(){
+super.print();
+System.out.println("Box weight="+weight);
+}
+
+/*
+double w(){
+	double p=super.w();
+return p;
+}222
+	double h(){
+	double q=super.h();
+return q;
+}
+double dd(){2222
+
+	 double r=super.dd();
+return r;
+}*/
+
+}
+
+class Shipment extends Boxweight{
+double cost;
+Shipment(Shipment ob){
+super(ob);
+cost=ob.cost;
+}
+
+Shipment(double a,double b,double c,double d,double e){
+super(a,b,c,d);
+cost=e;
+}
+
+void vl(){
+	double k,l,m,v;
+	k=super.w();
+	l=super.h();
+	m=super.dd();
+	v=k*l*m;
+	System.out.println("Volume ="+v);
+
+}
+void print(){
+	super.print();
+System.out.println("Box cost="+cost);
+}
+}
+
+class Mainclass1{
+public static void main(String args[]){
+	Shipment ship[]=new Shipment[4];
+
+	Scanner sc=new Scanner(System.in);
+	double a,b,c,d,e;
+
+	for(int i=0;i<3;i++){
+		System.out.println("\n"+(i+1)+" Input");
+System.out.println("Enter width :");
+		a=sc.nextDouble();
+System.out.println("Enter height :");
+		b=sc.nextDouble();
+		System.out.println("Enter depth :");
+		c=sc.nextDouble();
+		System.out.println("Enter weight :");
+		d=sc.nextDouble();
+		System.out.println("Enter cost :");
+		e=sc.nextDouble();
+
+
+	 ship[i]=new Shipment (a,b,c,d,e);
+ship[i].print();
+ship[i].vl();
+System.out.println();
+}
+
+}
+}

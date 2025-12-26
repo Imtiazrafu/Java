@@ -1,0 +1,21 @@
+
+
+import java.io.*;
+class Array2 {
+public static void main (String args[]) throws IOException{
+
+       BufferedReader stdin  = new BufferedReader (new InputStreamReader (System.in));
+
+       System.out.println("enter array:");
+
+       String S;
+       int num[] = new int[5];
+
+   	   for(int i=0;i<5;i++)
+          {
+          S=stdin.readLine();
+          num[i] =Integer. parseInt(S);
+    	  }
+
+	   }
+	}
